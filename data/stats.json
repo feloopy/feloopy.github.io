@@ -1011,11 +1011,6 @@
     "data": [
       {
         "category": "without_mirrors",
-        "date": "2026-06-07",
-        "downloads": 2
-      },
-      {
-        "category": "without_mirrors",
         "date": "2026-06-08",
         "downloads": 2
       },
@@ -1597,6 +1592,11 @@
       {
         "category": "without_mirrors",
         "date": "2026-12-04",
+        "downloads": 3
+      },
+      {
+        "category": "without_mirrors",
+        "date": "2026-12-05",
         "downloads": 3
       }
     ]
