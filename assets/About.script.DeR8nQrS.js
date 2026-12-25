@@ -1,0 +1,1 @@
+import{n as a}from'./i18n.7nMKU7mA.js';var t=document['querySelector']('[data-since=\x22en\x22]'),n=document['querySelector']('[data-since=\x22fa\x22]');t&&(t['textContent']=a('en')),n&&(n['textContent']=a('fa'));

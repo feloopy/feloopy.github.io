@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FelooPy Blog</title>
+    <link>https://feloopy.github.io/blog/</link>
+    <description>Release notes, design notes, and explanations from the FelooPy project.</description>
+    <language>en</language>
+    <atom:link href="https://feloopy.github.io/rss.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

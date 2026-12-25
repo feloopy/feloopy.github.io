@@ -1,0 +1,41 @@
+name: Deploy Website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare publish directory
+        run: |
+          set -e
+          mkdir -p publish
+          rsync -a --delete --exclude=.git --exclude=.github ./ publish/
+          touch publish/.nojekyll
+          for f in index.html 404.html robots.txt sitemap.xml; do
+            test -f "publish/$f" || { echo "MISSING $f"; exit 1; }
+            echo "OK $f"
+          done
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: publish
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
