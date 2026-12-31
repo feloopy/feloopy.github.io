@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /payment
+Disallow: /payment-ref
+
+Sitemap: https://feloopy.github.io/sitemap.xml

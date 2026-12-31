@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Knapsack">
+  <defs>
+    <linearGradient id="ks-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e45548"/>
+      <stop offset="1" stop-color="#b4261d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#ks-bg)"/>
+  <path d="M24 17c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="#fff4e2" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="15" y="18" width="34" height="34" rx="9" fill="#fff4e2"/>
+  <path d="M15 28c0-5.5 4.5-10 10-10h14c5.5 0 10 4.5 10 10v2c0 2.8-2.2 5-5 5H20c-2.8 0-5-2.2-5-5v-2z" fill="#ffd9a8"/>
+  <rect x="23" y="36" width="18" height="11" rx="4" fill="#e8b777"/>
+  <path d="M23 40h18" stroke="#b97a36" stroke-width="1.5" opacity=".45"/>
+  <rect x="20.5" y="26" width="5" height="9" rx="2" fill="#c9452f"/>
+  <rect x="38.5" y="26" width="5" height="9" rx="2" fill="#c9452f"/>
+  <circle cx="49" cy="15" r="6" fill="#ffd166"/>
+  <path d="M49 11.7l1.1 2.2 2.4.35-1.75 1.7.42 2.4L49 17.2l-2.17 1.15.42-2.4-1.75-1.7 2.4-.35z" fill="#9a5a12"/>
+</svg>

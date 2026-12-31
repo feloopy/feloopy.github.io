@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>FelooPy Blog</title>
+    <link>https://feloopy.github.io/blog/</link>
+    <description>Release notes, design notes, and explanations from the FelooPy project.</description>
+    <language>en</language>
+    <atom:link href="https://feloopy.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 14:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Decision Model Notation: Write Clearer Optimization Models</title>
+      <link>https://feloopy.github.io/blog/notations-in-decision-models/</link>
+      <guid isPermaLink="true">https://feloopy.github.io/blog/notations-in-decision-models/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:00 GMT</pubDate>
+      <dc:creator>Keivan Tafakkori</dc:creator>
+      <description>Learn how to introduce and keep mathematical notation consistent in decision models, so your optimization formulations are clear, correct, and easy to defend.</description>
+    </item>
+    <item>
+      <title>Why Better Solvers Are Not Enough in Operations Research</title>
+      <link>https://feloopy.github.io/blog/real-bottleneck-in-operations-research/</link>
+      <guid isPermaLink="true">https://feloopy.github.io/blog/real-bottleneck-in-operations-research/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Keivan Tafakkori</dc:creator>
+      <description>Why framing, out-of-sample testing, and maintenance matter more than solver hype in Python optimization, Rust rewrites, and AI-assisted OR.</description>
+    </item>
+  </channel>
+</rss>

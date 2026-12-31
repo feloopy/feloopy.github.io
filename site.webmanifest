@@ -1,0 +1,55 @@
+{
+  "id": "/ide/",
+  "name": "FelooPy IDE",
+  "short_name": "FelooPy IDE",
+  "description": "An integrated decision environment in Python for intelligent decisions at scale.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/ide/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#f7f5ef",
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Home",
+      "url": "/"
+    },
+    {
+      "name": "Engines",
+      "url": "/engines/"
+    },
+    {
+      "name": "Datasets",
+      "url": "/datasets/"
+    },
+    {
+      "name": "Blog",
+      "url": "/blog/"
+    }
+  ]
+}
